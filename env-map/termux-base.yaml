@@ -1,0 +1,11 @@
+# Generated 2026-12-27T13:38:45Z
+termux:
+  prefix: /data/data/com.termux/files/usr
+  home: /data/data/com.termux/files/home
+  shell: /data/data/com.termux/files/usr/bin/bash
+  path: /data/data/com.termux/files/usr/bin:/product/bin:/apex/com.android.runtime/bin:/apex/com.android.art/bin:/apex/com.android.virt/bin:/system_ext/bin:/system/bin:/system/xbin:/odm/bin:/vendor/bin:/vendor/xbin
+  android:
+    version: 16
+    arch: aarch64
+packages:
+  installed_count: 280

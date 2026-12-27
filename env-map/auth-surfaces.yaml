@@ -1,0 +1,24 @@
+# Auth surfaces map (redacted / placeholder only)
+# Generated skeleton – fill real non-secret values later
+
+ifttt:
+  account_present: true          # change to false if not logged in
+  webhooks_enabled: unknown
+  applets_count: unknown
+  notes: "Map webhooks, service connections, and any API tokens later. Never commit live keys."
+
+google:
+  auth_app_13: present           # placeholder
+  notes: "Wire Google-Auth-App-13 here"
+
+github:
+  auth_method: none_yet          # will be oauth or pat
+  notes: "Add after remote is connected"
+
+cookie_audit:
+  status: not_started
+  notes: "Bridge later"
+
+shell_identities:
+  status: not_started
+  notes: "Bridge later"
