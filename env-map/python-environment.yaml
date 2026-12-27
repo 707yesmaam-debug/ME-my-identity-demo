@@ -1,0 +1,23 @@
+# Python environment snapshot
+# Generated 2026-12-27
+
+python:
+  version: "3.13.13"
+  binary: /data/data/com.termux/files/usr/bin/python
+  python3_binary: /data/data/com.termux/files/usr/bin/python3
+
+pip:
+  status: missing
+  notes: "python -m pip → No module named pip"
+
+installed_packages:
+  status: none_detected
+  checked:
+    - pandas: not found
+    - numpy: not found
+    - requests: not found
+
+notes: |
+  Clean minimal Python install.
+  Previous mentions of pandas / pip leftovers are not present in the current environment.
+  No requirements.txt, Pipfile, or pyproject.toml found in the project or shallow home search.
