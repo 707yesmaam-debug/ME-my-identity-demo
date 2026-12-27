@@ -1,0 +1,34 @@
+# Detailed Termux environment map
+# Generated 2026-12-27T14:13:32Z
+
+basic:
+  prefix: /data/data/com.termux/files/usr
+  home: /data/data/com.termux/files/home
+  shell: /data/data/com.termux/files/usr/bin/bash
+  user: u0_a439
+  hostname: localhost
+  arch: aarch64
+  kernel: 6.1.128-android14-11-32532371-abX210XXSCEZGC
+  android_version: 16
+  android_sdk: 36
+  device: SM-X210
+
+path:
+  full: "/data/data/com.termux/files/usr/bin:/product/bin:/apex/com.android.runtime/bin:/apex/com.android.art/bin:/apex/com.android.virt/bin:/system_ext/bin:/system/bin:/system/xbin:/odm/bin:/vendor/bin:/vendor/xbin"
+
+packages:
+  total_installed: 280
+  key_tools:
+    curl: /data/data/com.termux/files/usr/bin/curl
+    jq: /data/data/com.termux/files/usr/bin/jq
+    git: /data/data/com.termux/files/usr/bin/git
+    gh: /data/data/com.termux/files/usr/bin/gh
+    python: /data/data/com.termux/files/usr/bin/python
+    node: /data/data/com.termux/files/usr/bin/node
+
+storage:
+  home_size: 
+  termux_root_size: 
+
+notes: |
+  Non-secret snapshot. Review before public commit.
