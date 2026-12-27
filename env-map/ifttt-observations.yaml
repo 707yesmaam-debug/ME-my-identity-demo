@@ -1,0 +1,17 @@
+# IFTTT surface observations
+# Last updated: 2026-12-27
+
+status:
+  login_shows: "nothing connected"
+  request_alerts: true
+  alert_type: "maxed out requests (daily or monthly allocation)"
+  notes: |
+    Observed discrepancy: UI reports no connections while rate-limit / quota alerts are received.
+    Shell association suspected by user but not yet verified in this map.
+    No live tokens or credentials stored here.
+
+next_mapping_steps:
+  - Confirm whether any applets or webhooks still exist
+  - Check IFTTT activity / usage logs if accessible
+  - Document any webhook URLs or service connections that appear
+  - Note any correlation with Termux / shell activity (without assuming causation)
